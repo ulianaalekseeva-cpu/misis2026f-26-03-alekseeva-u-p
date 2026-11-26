@@ -1,4 +1,4 @@
-﻿#include "stack.hpp"
+﻿#include "stacka.hpp"
 template <typename T>
 Stack<T>::Stack() :data_(nullptr), size_(0), capacity_(0) {}
 template <typename T>
@@ -8,25 +8,24 @@ Stack<T>::~Stack() {
 template <typename T>
 void Stack<T>::reserve(size_t new_cap) {
 	if (new_cap <= capacity_) {
-		return; //если памяти хватает, то выходим
+		return; 
 	}
-	T* new_data = new T[new_cap]; //выделяем масссив нужного размера
+	T* new_data = new T[new_cap];
 	for (size_t i = 0; i < size_; ++i) {
 		new_data[i] = data_[i];
-	}//копируем старые элементы в новый массив
-	delete[] data_;//освобождаем память
-	data_ = new_data;//обновили указатель
-	capacity_ = new_cap;//обновили емкость
+	}
+	delete[] data_;
+	data_ = new_data;
+	capacity_ = new_cap;
 
 }
 template <typename T>
 void Stack<T>::push(const T& value) {
-	if (size_ == capacity_) {//если нет места, то расширяем
-		size_t new_cap = (capacity_ == 0) ? 1 : capacity_ * 2; //если capcity_ ==0, то берем 1, иначе удваиваем
+	if (size_ == capacity_) {
+		size_t new_cap = (capacity_ == 0) ? 1 : capacity_ * 2; 
 		reserve(new_cap);
 	}
-	data_[size_] = value; //кладем элемент
-	++size_; //увеличиваем размер
+	data_[size_] = value; 
 }
 template <typename T>
 void Stack<T> ::pop() {

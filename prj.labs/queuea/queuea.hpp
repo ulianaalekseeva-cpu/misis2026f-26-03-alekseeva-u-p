@@ -22,6 +22,6 @@ private:
 	size_t size_;
 	size_t capacity_;
 	size_t head_;
-	size_t tril_;
+	size_t tail_;
 	void reserve(size_t new_cap);
 };

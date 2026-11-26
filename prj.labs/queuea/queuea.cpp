@@ -13,7 +13,7 @@ void Queue<T>::reserve(size_t new_cap) {
 	if (new_cap <= capacity_) return;
 	T* new_data = new T[new_cap];
 	for (size_t i = 0; i < size_; ++i) {
-		new_data[i] = data_[(head_ + i) % capacity];
+		new_data[i] = data_[(head_ + i) % capacity_];
 	}
 	delete[] data_;
 	data_ = new_data;
@@ -69,7 +69,7 @@ const T& Queue<T>::back() const{
 	if (size_ == 0) {
 		throw std::out_of_range("BACK CONST: queue is emptty");
 	}
-	return data[(tail_ - 1 +capacity_)%capacity_];
+	return data_[(tail_ - 1 +capacity_)%capacity_];
 }
 template <typename T>
 void Queue<T>::clear() {
@@ -109,17 +109,17 @@ Queue<T>& Queue<T>::operator=(const Queue& other) {
 
 	if (capacity_ > 0) {
 		data_ = new T[capacity_];
-		for (size_t i = 0; i < size_; i++) {
-			dtat_[i] = other.data_[(other.head_ + i) % other.capacity_];
+		for (size_t i = 0; i < size_; ++i) {
+			data_[i] = other.data_[(other.head_ + i) % other.capacity_];
 		}
 	}
 	else {
 		data_ = nullptr;
 	}
-	return this*;
+	return *this;
 }
-template class Stack<int>;
-template class Stack<double>;
-template class Stack<std::string>;
-template class Stack<char>;
-template class Stack<int64_t>;
+template class Queue<int>;
+template class Queue<double>;
+template class Queue<std::string>;
+template class Queue<char>;
+template class Queue<int64_t>;

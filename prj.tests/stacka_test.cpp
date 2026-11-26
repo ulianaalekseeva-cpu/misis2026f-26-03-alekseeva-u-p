@@ -1,6 +1,6 @@
 ﻿#include <iostream>
 #include <cstdint>
-#include "stack.hpp"
+#include "stacka.hpp"
 
 int main() {
 	std::cout << "--- Testing Stack ---" << std::endl;
