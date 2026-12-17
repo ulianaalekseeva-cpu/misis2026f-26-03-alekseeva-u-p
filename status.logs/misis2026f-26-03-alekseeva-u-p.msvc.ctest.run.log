@@ -13,8 +13,18 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_arrayd.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayd.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayd.exe.exe
- 1/15 Test  #6: doctest_arrayd ...................***Not Run   0.00 sec
-      Start  7: doctest_arrayt
+ 1/22 Test  #6: doctest_arrayd ...................***Not Run   0.00 sec
+      Start  7: doctest_arrayd_m
+Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayd_m.exe
+Looked in the following places:
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayd_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayd_m.exe.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_arrayd_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_arrayd_m.exe.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayd_m.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayd_m.exe.exe
+ 2/22 Test  #7: doctest_arrayd_m .................***Not Run   0.00 sec
+      Start  8: doctest_arrayt
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayt.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayt.exe
@@ -23,8 +33,8 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_arrayt.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayt.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_arrayt.exe.exe
- 2/15 Test  #7: doctest_arrayt ...................***Not Run   0.00 sec
-      Start  8: doctest_complex
+ 3/22 Test  #8: doctest_arrayt ...................***Not Run   0.00 sec
+      Start  9: doctest_complex
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex.exe
@@ -33,8 +43,8 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_complex.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex.exe.exe
- 3/15 Test  #8: doctest_complex ..................***Not Run   0.00 sec
-      Start  9: doctest_complex_io
+ 4/22 Test  #9: doctest_complex ..................***Not Run   0.00 sec
+      Start 10: doctest_complex_io
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_io.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_io.exe
@@ -43,8 +53,18 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_complex_io.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_io.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_io.exe.exe
- 4/15 Test  #9: doctest_complex_io ...............***Not Run   0.00 sec
-      Start 10: doctest_rational
+ 5/22 Test #10: doctest_complex_io ...............***Not Run   0.00 sec
+      Start 11: doctest_complex_m
+Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_m.exe
+Looked in the following places:
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_m.exe.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_complex_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_complex_m.exe.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_m.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_complex_m.exe.exe
+ 6/22 Test #11: doctest_complex_m ................***Not Run   0.00 sec
+      Start 12: doctest_rational
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational.exe
@@ -53,8 +73,8 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_rational.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational.exe.exe
- 5/15 Test #10: doctest_rational .................***Not Run   0.00 sec
-      Start 11: doctest_rational_io
+ 7/22 Test #12: doctest_rational .................***Not Run   0.00 sec
+      Start 13: doctest_rational_io
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_io.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_io.exe
@@ -63,8 +83,18 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_rational_io.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_io.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_io.exe.exe
- 6/15 Test #11: doctest_rational_io ..............***Not Run   0.00 sec
-      Start 12: doctest_queuea
+ 8/22 Test #13: doctest_rational_io ..............***Not Run   0.00 sec
+      Start 14: doctest_rational_m
+Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_m.exe
+Looked in the following places:
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_m.exe.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_rational_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_rational_m.exe.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_m.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_rational_m.exe.exe
+ 9/22 Test #14: doctest_rational_m ...............***Not Run   0.00 sec
+      Start 15: doctest_queuea
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea.exe
@@ -73,8 +103,18 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_queuea.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea.exe.exe
- 7/15 Test #12: doctest_queuea ...................***Not Run   0.00 sec
-      Start 13: doctest_queuel
+10/22 Test #15: doctest_queuea ...................***Not Run   0.00 sec
+      Start 16: doctest_queuea_m
+Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea_m.exe
+Looked in the following places:
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea_m.exe.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_queuea_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_queuea_m.exe.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea_m.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuea_m.exe.exe
+11/22 Test #16: doctest_queuea_m .................***Not Run   0.00 sec
+      Start 17: doctest_queuel
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel.exe
@@ -83,8 +123,18 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_queuel.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel.exe.exe
- 8/15 Test #13: doctest_queuel ...................***Not Run   0.00 sec
-      Start 14: doctest_stacka
+12/22 Test #17: doctest_queuel ...................***Not Run   0.00 sec
+      Start 18: doctest_queuel_m
+Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel_m.exe
+Looked in the following places:
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel_m.exe.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_queuel_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_queuel_m.exe.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel_m.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_queuel_m.exe.exe
+13/22 Test #18: doctest_queuel_m .................***Not Run   0.00 sec
+      Start 19: doctest_stacka
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka.exe
@@ -93,8 +143,18 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_stacka.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka.exe.exe
- 9/15 Test #14: doctest_stacka ...................***Not Run   0.00 sec
-      Start 15: doctest_stackl
+14/22 Test #19: doctest_stacka ...................***Not Run   0.00 sec
+      Start 20: doctest_stacka_m
+Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka_m.exe
+Looked in the following places:
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka_m.exe.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_stacka_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_stacka_m.exe.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka_m.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stacka_m.exe.exe
+15/22 Test #20: doctest_stacka_m .................***Not Run   0.00 sec
+      Start 21: doctest_stackl
 Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl.exe
 Looked in the following places:
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl.exe
@@ -103,29 +163,46 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_stackl.exe.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl.exe.exe
-10/15 Test #15: doctest_stackl ...................***Not Run   0.00 sec
-11/15 Test  #1: complex_test .....................   Passed    0.39 sec
-12/15 Test  #2: queuea_test ......................   Passed    0.32 sec
-13/15 Test  #5: stackl_test ......................   Passed    0.07 sec
-14/15 Test  #4: stacka_test ......................Exit code 0xc0000409
-***Exception:   0.91 sec
-15/15 Test  #3: rational_test ....................***Timeout   9.85 sec
+16/22 Test #21: doctest_stackl ...................***Not Run   0.00 sec
+      Start 22: doctest_stackl_m
+Could not find executable D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl_m.exe
+Looked in the following places:
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl_m.exe.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_stackl_m.exe
+D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/doctest_stackl_m.exe.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl_m.exe
+Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl_m.exe.exe
+17/22 Test #22: doctest_stackl_m .................***Not Run   0.00 sec
+18/22 Test  #1: complex_test .....................   Passed    0.26 sec
+19/22 Test  #2: queuea_test ......................   Passed    0.21 sec
+20/22 Test  #5: stackl_test ......................   Passed    0.05 sec
+21/22 Test  #4: stacka_test ......................Exit code 0xc0000409
+***Exception:   0.52 sec
+22/22 Test  #3: rational_test ....................***Timeout   9.89 sec
 
-20% tests passed, 12 tests failed out of 15
+14% tests passed, 19 tests failed out of 22
 
-Total Test time (real) =  10.13 sec
+Total Test time (real) =  10.11 sec
 
 The following tests FAILED:
 	  3 - rational_test (Timeout)
 	  4 - stacka_test (Exit code 0xc0000409
 )
 	  6 - doctest_arrayd (Not Run)
-	  7 - doctest_arrayt (Not Run)
-	  8 - doctest_complex (Not Run)
-	  9 - doctest_complex_io (Not Run)
-	 10 - doctest_rational (Not Run)
-	 11 - doctest_rational_io (Not Run)
-	 12 - doctest_queuea (Not Run)
-	 13 - doctest_queuel (Not Run)
-	 14 - doctest_stacka (Not Run)
-	 15 - doctest_stackl (Not Run)
+	  7 - doctest_arrayd_m (Not Run)
+	  8 - doctest_arrayt (Not Run)
+	  9 - doctest_complex (Not Run)
+	 10 - doctest_complex_io (Not Run)
+	 11 - doctest_complex_m (Not Run)
+	 12 - doctest_rational (Not Run)
+	 13 - doctest_rational_io (Not Run)
+	 14 - doctest_rational_m (Not Run)
+	 15 - doctest_queuea (Not Run)
+	 16 - doctest_queuea_m (Not Run)
+	 17 - doctest_queuel (Not Run)
+	 18 - doctest_queuel_m (Not Run)
+	 19 - doctest_stacka (Not Run)
+	 20 - doctest_stacka_m (Not Run)
+	 21 - doctest_stackl (Not Run)
+	 22 - doctest_stackl_m (Not Run)
