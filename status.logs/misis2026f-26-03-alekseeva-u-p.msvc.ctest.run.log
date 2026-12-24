@@ -174,16 +174,16 @@ D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/Release/do
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl_m.exe
 Release/D:/projects/misis2026f-check/misis2026f-26-03-alekseeva-u-p/bin.check/doctest_stackl_m.exe.exe
 17/22 Test #22: doctest_stackl_m .................***Not Run   0.00 sec
-18/22 Test  #1: complex_test .....................   Passed    0.23 sec
-19/22 Test  #2: queuea_test ......................   Passed    0.19 sec
+18/22 Test  #1: complex_test .....................   Passed    0.18 sec
+19/22 Test  #2: queuea_test ......................   Passed    0.15 sec
 20/22 Test  #5: stackl_test ......................   Passed    0.04 sec
 21/22 Test  #4: stacka_test ......................Exit code 0xc0000409
-***Exception:   0.41 sec
-22/22 Test  #3: rational_test ....................***Timeout   9.91 sec
+***Exception:   0.39 sec
+22/22 Test  #3: rational_test ....................***Timeout   9.94 sec
 
 14% tests passed, 19 tests failed out of 22
 
-Total Test time (real) =  10.08 sec
+Total Test time (real) =  10.11 sec
 
 The following tests FAILED:
 	  3 - rational_test (Timeout)

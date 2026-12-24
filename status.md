@@ -1,4 +1,4 @@
-STAMP: 20261224-095534
+STAMP: 20261224-105459
 OK: file codeforces.id is correct
 ERROR: file prj.codeforces/1512b.cpp is absent
 ERROR: file prj.labs/arrayd/arrayd.hpp is absent
@@ -31,7 +31,7 @@ ERROR: lab arrayt - test build failed
 ERROR: lab stackl - test build failed
 ERROR: lab stacka - test build failed
 ERROR: lab queuea - test build failed
-ERROR: lab queuea - test build failed
+ERROR: lab queuel - test build failed
 ERROR: lab arrayd_m - test build failed
 ERROR: lab stackl_m - test build failed
 ERROR: lab stacka_m - test build failed
